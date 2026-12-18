@@ -28,6 +28,6 @@
 開催日程一覧<br>
   <br>
 <br>開催予定  <br>
-# 2026/12/20 Mon 13:00-17:00 <br>
+# 2026/12/20 は中止とさせてください <br>
 
-参加申し込みはこちら：<br>[![申し込みボタン](./img/application_button.gif)](https://coderdojo-matsuyama.doorkeeper.jp/events/200897)
+<!-- 参加申し込みはこちら：<br>[![申し込みボタン](./img/application_button.gif)](https://coderdojo-matsuyama.doorkeeper.jp/events/200897) -->
